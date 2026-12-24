@@ -29,7 +29,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `a82205c176` | Te rog. | teh rog. | please |  |
 | `fd0099265c` | vă rog | vuh rog | example in the note for: please |  |
 | `efca66bc64` | Cum te cheamă? | koom teh KYAH-muh? | what's your name? |  |
-| `68e3ac3056` | Mă numesc Andrei. | muh noo-MESK ahn-DRAY. | my name is {Andrei/Ioana} |  |
+| `68e3ac3056` | Mă numesc Andrei. | muh noo-MESK ahn-DRAY. | my name is Andrei |  |
 | `5d829a41c2` | Îmi pare bine! | îmʸ PAH-reh BEE-neh! | nice to meet you |  |
 | `493327d5e5` | La revedere! | lah reh-veh-DEH-reh! | goodbye |  |
 | `7b510d3064` | Pa, ai grijă de tine! | pah, ahy GREE-zhuh deh TEE-neh! | bye, take care |  |
@@ -37,7 +37,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `ba9258f656` | Bună! Ce mai faci? | BOO-nuh! cheh mahy fahch? | conversation: Hi! How are you? |  |
 | `fb2cc197e1` | Bine, mulțumesc. Și tu? | BEE-neh, mool-tsoo-MESK. shee too? | conversation: I'm fine, thanks. And you? |  |
 | `19432e642a` | Bine! Cum te cheamă? | BEE-neh! koom teh KYAH-muh? | conversation: Fine! What's your name? |  |
-| `f3b1982c2c` | Mă numesc Andrei. Și tu? | muh noo-MESK ahn-DRAY. shee too? | conversation: My name is {Andrei/Ioana}. And you? |  |
+| `f3b1982c2c` | Mă numesc Andrei. Și tu? | muh noo-MESK ahn-DRAY. shee too? | conversation: My name is Andrei. And you? |  |
 | `0b1e8272bc` | Mă numesc Alex. Îmi pare bine! | muh noo-MESK AH-leks. îmʸ PAH-reh BEE-neh! | conversation: My name is Alex. Nice to meet you! |  |
 
 ## Unit 2 · Getting by
@@ -366,7 +366,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `b170f069e8` | La ce etaj? | lah cheh eh-TAHZH? | which floor? |  |
 | `28169432b5` | Bună seara. Am o rezervare. | BOO-nuh SYAH-rah. ahm oh reh-zer-VAH-reh. | conversation: Good evening. I have a reservation. |  |
 | `0352ac104e` | Pe ce nume? | peh cheh NOO-meh? | conversation: What's the name? |  |
-| `cf15dbe823` | Andrei. O cameră pentru două nopți. | ahn-DRAY. oh KAH-meh-ruh PEN-troo DOH-uh noptsʸ. | conversation: {Andrei/Ioana}. A room for two nights. |  |
+| `cf15dbe823` | Andrei. O cameră pentru două nopți. | ahn-DRAY. oh KAH-meh-ruh PEN-troo DOH-uh noptsʸ. | conversation: Andrei. A room for two nights. |  |
 | `3810d42f84` | Poftiți cheia. Camera doisprezece. | pof-TEETSʸ KEH-yah. KAH-meh-rah DOY-spreh-zeh-cheh. | conversation: Here is the key. Room twelve. |  |
 | `9fb3fa945b` | Da. E la ora șapte. | dah. yeh lah OH-rah SHAHP-teh. | conversation: Yes. It's at seven o'clock. |  |
 | `e0a5f8dcfc` | Și care e parola de la wifi? | shee KAH-reh yeh pah-ROH-lah deh lah WAHY-fahy? | conversation: And what's the wifi password? |  |
@@ -606,7 +606,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 
 | File name | Romanian | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
-| `cd7774f676` | Alo, sunt Andrei. | ah-LOH, soont ahn-DRAY. | hello, this is {Andrei/Ioana} |  |
+| `cd7774f676` | Alo, sunt Andrei. | ah-LOH, soont ahn-DRAY. | hello, this is Andrei |  |
 | `a03703ee59` | Cine e la telefon? | CHEE-neh yeh lah teh-leh-FON? | who am I speaking to? |  |
 | `f5fc03d6d9` | Alex e acolo? | AH-leks yeh ah-KOH-loh? | is Alex there? |  |
 | `a75d2782ef` | O clipă. | oh KLEE-puh. | one moment |  |
