@@ -681,3 +681,25 @@ return {
   "te-adânciră": L("(they) plunged you", ["plunged", "sunk"]),
 };
 })();
+
+// Words of the short texts (texts.js).
+Object.assign(window.LEXICON, {
+  "ieșire": { en: "exit", match: ["exit"] },
+  "toaletă": { en: "a toilet", match: ["toilet"] },
+  "farmacie": { en: "a pharmacy", match: ["pharmacy"] },
+  "autobuz": { en: "a bus", match: ["bus"] },
+  "cafenea": { en: "a café", match: ["café"] },
+  "kilogram": { en: "a kilo", match: ["a kilo"] },
+  "cumpăra": { en: "buy (nu cumpăra: don't buy)", match: ["buy"] },
+  "prima": { en: "first", match: ["first"] },
+  "dată": { en: "a time (prima dată: the first time)", match: ["time"] },
+  "muzeu": { en: "a museum", match: ["museum"] },
+  "ieftină": { en: "cheap", match: ["cheap"] },
+  "hotel": { en: "a hotel", match: ["hotel"] },
+  "dragă": { en: "dear", match: ["dear"] },
+  "bea": { en: "drink!", match: ["drink"] },
+  "într-o": { en: "in a, on a (într-o zi: one day)", match: [] },
+  "Maria": { en: "Maria (a name)", match: ["maria"] },
+  "îngrijorată": { en: "worried (a woman)", match: ["worried"] },
+  "domn": { en: "a gentleman", match: [] },
+});

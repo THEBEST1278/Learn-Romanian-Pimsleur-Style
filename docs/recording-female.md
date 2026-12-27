@@ -1,6 +1,6 @@
 # Phrases to record: female voice
 
-For a woman: these are the forms a woman says. 0 of 758 recorded so far.
+For a woman: these are the forms a woman says. 0 of 791 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -943,3 +943,41 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `f1e6c0bdf9` | hartă | HAHR-tuh | name of h (letter) |  |
 | `99df988b77` | mama | MAH-mah | name of ´ (letter) |  |
 | `1b23d23c6c` | Mama e acasă. | MAH-mah yeh ah-KAH-suh. | example for ´: Mum is at home. |  |
+
+## Short texts
+
+| File name | Romanian | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `23a6f68508` | deschis | des-KEES | Signs in town: Open |  |
+| `c70a913e3a` | azi închis | ahzʸ în-KEES | Signs in town: Closed today |  |
+| `fd81c526ce` | ieșire | ee-eh-SHEE-reh | Signs in town: Exit |  |
+| `8253eb1a97` | toaletă | toh-ah-LEH-tuh | Signs in town: Toilet |  |
+| `3a8f73f7bd` | farmacie | far-mah-CHEE-yeh | Signs in town: Pharmacy |  |
+| `597919ed54` | bună! mă numesc Ioana. | BOO-nuh! muh noo-MESK YWAH-nah. | Ioana introduces herself: Hello! My name is Ioana. |  |
+| `c5f2d67745` | locuiesc în București. | loh-koo-YESK în boo-koo-RESHTʸ. | Ioana introduces herself: I live in Bucharest. |  |
+| `9a78becc4d` | am treizeci de ani și sunt profesoară. | ahm tray-ZECH deh ahnʸ shee soont proh-feh-SWAH-ruh. | Ioana introduces herself: I'm thirty, and I'm a teacher. |  |
+| `548ab9b62f` | sunt căsătorită și am doi copii. | soont kuh-suh-toh-REE-tuh shee ahm doy koh-PEE. | Ioana introduces herself: I'm married and I have two children. |  |
+| `376294b865` | îmi place muzica. | îmʸ PLAH-cheh MOO-zee-kah. | Ioana introduces herself: I like music. |  |
+| `c63b171bc3` | mergi la piață, te rog. | merj lah PYAH-tsuh, teh rog. | A shopping list: Please go to the market. |  |
+| `bbc38bc806` | avem nevoie de pâine, lapte și ouă. | ah-VEM neh-VOH-yeh deh PÎY-neh, LAHP-teh shee OH-wuh. | A shopping list: We need bread, milk and eggs. |  |
+| `2e44b2ef65` | și un kilogram de roșii. | shee oon kee-lohg-RAHM deh ROH-shee. | A shopping list: And a kilo of tomatoes. |  |
+| `eb9646b5e0` | nu cumpăra pește: e prea scump. | noo koom-PUH-rah PESH-teh: yeh pryah skoomp. | A shopping list: Don't buy fish: it's too expensive. |  |
+| `bfca49a8a3` | mulțumesc! ne vedem diseară. | mool-tsoo-MESK! neh veh-DEM dee-SYAH-ruh. | A shopping list: Thank you! See you this evening. |  |
+| `01de96c1d5` | bună! acum sunt la Brașov. | BOO-nuh! ah-KOOM soont lah brah-SHOV. | A message from Brașov: Hi! I'm in Brașov now. |  |
+| `c4d03e612f` | e prima dată când sunt aici și e foarte frumos. | yeh PREE-mah DAH-tuh kînd soont ah-EECH shee yeh FWAHR-teh froo-MOS. | A message from Brașov: This is my first time here, and it's very beautiful. |  |
+| `262f4439c0` | ieri am fost la muzeu. | yerʸ ahm fost lah moo-ZEH-oo. | A message from Brașov: Yesterday I went to the museum. |  |
+| `3074e1f642` | mâncarea e foarte bună și e ieftină. | mîn-KAH-ryah yeh FWAHR-teh BOO-nuh shee yeh ee-ehf-TEE-nuh. | A message from Brașov: The food is very good, and it's cheap. |  |
+| `27b23ba332` | mâine o să plouă, deci stau la hotel. | MÎY-neh oh suh PLOH-uh, dech stow lah hoh-TEHL. | A message from Brașov: Tomorrow it will rain, so I'm staying at the hotel. |  |
+| `f3a263a7dc` | mi-e dor de tine! | myeh dor deh TEE-neh! | A message from Brașov: I miss you! |  |
+| `855bbf9835` | bună, dragă! ce mai faci azi? | BOO-nuh, DRAH-guh! cheh mahy fahch ahzʸ? | A message from Grandma: Hello, my dear! How are you today? |  |
+| `b4eebff5ad` | mama ta spune că ai febră. | MAH-mah tah SPOO-neh kuh ahy FEH-bruh. | A message from Grandma: Your mum says you have a fever. |  |
+| `fc1fb80ec5` | bea ceai și dormi mult. | BEH-ah chahy shee dormʸ moolt. | A message from Grandma: Drink tea and sleep a lot. |  |
+| `51fe5a5cc8` | nu merge mâine la serviciu. | noo MER-jeh MÎY-neh lah ser-VEE-choo. | A message from Grandma: Don't go to work tomorrow. |  |
+| `2a64aab0ab` | mă rog pentru tine. | muh rog PEN-troo TEE-neh. | A message from Grandma: I'm praying for you. |  |
+| `3d6b21f14e` | însănătoșire grabnică! Dumnezeu să te binecuvânteze! | în-suh-nuh-toh-SHEE-reh GRAHB-nee-kuh! doom-neh-ZEHW suh teh bee-neh-koo-vîn-TEH-zeh! | A message from Grandma: Get well soon. God bless you! |  |
+| `12829f9580` | într-o zi, Maria a mers la piață. | într-oh zee, mah-REE-ah ah mers lah PYAH-tsuh. | The lost wallet: One day Maria went to the market. |  |
+| `347ad4809c` | deodată a spus: "unde e portofelul meu?" | dyoh-DAH-tuh ah spoos: "OON-deh yeh por-toh-FEH-lool mehw?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `c9a06c4c0d` | era foarte îngrijorată. | yeh-RAH FWAHR-teh în-gree-zhoh-RAH-tuh. | The lost wallet: She was very worried. |  |
+| `6eefde669c` | un domn a spus: "e portofelul dumneavoastră?" | oon dohmn ah spoos: "yeh por-toh-FEH-lool doom-nyah-VWAHS-truh?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `e2ee4fce40` | "da! mulțumesc!" a spus Maria. | "dah! mool-tsoo-MESK!" ah spoos mah-REE-ah. | The lost wallet: “Yes! Thank you!” said Maria. |  |
+| `e3dfc56f89` | până la urmă era fericită. "slavă Domnului!" | PÎ-nuh lah OOR-muh yeh-RAH feh-ree-CHEE-tuh. "SLAH-vuh DOM-noo-looy!" | The lost wallet: In the end she was happy. “Thank God!” |  |

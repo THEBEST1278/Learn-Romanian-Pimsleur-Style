@@ -1,6 +1,6 @@
 # Phrases to record: male voice
 
-For a man: these are the forms a man says. 0 of 758 recorded so far.
+For a man: these are the forms a man says. 0 of 774 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -943,3 +943,24 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `f1e6c0bdf9` | hartă | HAHR-tuh | name of h (letter) |  |
 | `99df988b77` | mama | MAH-mah | name of ´ (letter) |  |
 | `1b23d23c6c` | Mama e acasă. | MAH-mah yeh ah-KAH-suh. | example for ´: Mum is at home. |  |
+
+## Short texts
+
+| File name | Romanian | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `23a6f68508` | deschis | des-KEES | Signs in town: Open |  |
+| `c70a913e3a` | azi închis | ahzʸ în-KEES | Signs in town: Closed today |  |
+| `fd81c526ce` | ieșire | ee-eh-SHEE-reh | Signs in town: Exit |  |
+| `8253eb1a97` | toaletă | toh-ah-LEH-tuh | Signs in town: Toilet |  |
+| `3a8f73f7bd` | farmacie | far-mah-CHEE-yeh | Signs in town: Pharmacy |  |
+| `87957b66c3` | bună! scuze, am întârziat. | BOO-nuh! SKOO-zeh, ahm în-tîr-ZYAHT. | A friend who's late: Hi! Sorry, I'm late. |  |
+| `9391461597` | plouă mult. | PLOH-uh moolt. | A friend who's late: It's raining a lot. |  |
+| `9fddbfc3f6` | sunt în autobuz. | soont în ah-oo-toh-BOOZ. | A friend who's late: I'm on the bus. |  |
+| `959ad8aa3f` | în zece minute sunt la cafenea. | în ZEH-cheh mee-NOO-teh soont lah kah-feh-NEH-ah. | A friend who's late: I'll be at the café in ten minutes. |  |
+| `deef8530cc` | mi-e foarte foame! pe curând! | myeh FWAHR-teh FWAH-meh! peh koo-RÎND! | A friend who's late: I'm very hungry! See you soon! |  |
+| `12829f9580` | într-o zi, Maria a mers la piață. | într-oh zee, mah-REE-ah ah mers lah PYAH-tsuh. | The lost wallet: One day Maria went to the market. |  |
+| `347ad4809c` | deodată a spus: "unde e portofelul meu?" | dyoh-DAH-tuh ah spoos: "OON-deh yeh por-toh-FEH-lool mehw?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `c9a06c4c0d` | era foarte îngrijorată. | yeh-RAH FWAHR-teh în-gree-zhoh-RAH-tuh. | The lost wallet: She was very worried. |  |
+| `6eefde669c` | un domn a spus: "e portofelul dumneavoastră?" | oon dohmn ah spoos: "yeh por-toh-FEH-lool doom-nyah-VWAHS-truh?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `e2ee4fce40` | "da! mulțumesc!" a spus Maria. | "dah! mool-tsoo-MESK!" ah spoos mah-REE-ah. | The lost wallet: “Yes! Thank you!” said Maria. |  |
+| `e3dfc56f89` | până la urmă era fericită. "slavă Domnului!" | PÎ-nuh lah OOR-muh yeh-RAH feh-ree-CHEE-tuh. "SLAH-vuh DOM-noo-looy!" | The lost wallet: In the end she was happy. “Thank God!” |  |
